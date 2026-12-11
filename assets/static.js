@@ -1,6 +1,6 @@
 (function () {
   'use strict';
-  var SITE = {
+  var DEFAULTS = {
     site_name: 'وصلة نت',
     site_tagline: 'اتصل بالإنترنت بسهولة وسرعة',
     hero_badge: 'كروت واي فاي أصلية · تشغيل فوري',
@@ -13,6 +13,7 @@
     support_hours: 'يوميًا من 10 صباحًا حتى 12 منتصف الليل',
     support_text: 'لو حصلت أي مشكلة في الكود أو الدفع، كلّمنا على واتساب وهنساعدك على طول.'
   };
+  var SITE = Object.assign({}, DEFAULTS, window.SITE || {});
   var PACKAGES = (window.PACKAGES || []).map(function (p, i) {
     return {
       slug: p.slug || ('pkg' + (i + 1)),
