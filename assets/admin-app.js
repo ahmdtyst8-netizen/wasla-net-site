@@ -144,7 +144,7 @@
       '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">' +
       '<div><strong>المستودع:</strong> <span class="mono">' + esc(OWNER + '/' + REPO) + '</span><br>' +
       '<span style="font-size:.82rem;color:var(--muted)">اتحفظ؟ الموقع هيتحدث خلال دقيقة.</span></div>' +
-      '<a class="btn btn-sm btn-ghost" href="/" target="_blank" rel="noopener">فتح الموقع</a></div></div>' +
+      '<a class="btn btn-sm btn-ghost" href="./" target="_blank" rel="noopener">فتح الموقع</a></div></div>' +
       '<div class="card"><h2>الباقات</h2><div id="pkg-list"></div>' +
       '<button class="btn btn-ghost btn-sm" id="btn-add" style="margin-top:6px">+ إضافة باقة</button>' +
       '<div style="margin-top:14px"><button class="btn" id="btn-save-pkg">حفظ الباقات</button></div></div>' +
