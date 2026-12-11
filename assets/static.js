@@ -3,9 +3,9 @@
   var DEFAULTS = {
     site_name: 'وصلة نت',
     site_tagline: 'اتصل بالإنترنت بسهولة وسرعة',
-    hero_badge: 'كروت واي فاي أصلية · تشغيل فوري',
+    hero_badge: 'كروت واي فاي أصلية · دفع فودافون كاش',
     hero_title: 'اتصل بالإنترنت بسهولة وسرعة',
-    hero_subtitle: 'كروت واي فاي جاهزة للتشغيل في ثواني. اختار الباقة، حوّل على فودافون كاش، واستلم الكود على طول.',
+    hero_subtitle: 'كروت واي فاي جاهزة للتشغيل. اختار الباقة، حوّل على فودافون كاش، وابعت الطلب على واتساب، وهنرد عليك بالكود بعد ما نتأكد من التحويل.',
     about_text: 'بنبيع كروت إنترنت جاهزة لأي شبكة واي فاي محلية.',
     footer_note: 'جميع الحقوق محفوظة',
     support_phone: '01007442974',
@@ -59,7 +59,7 @@
             '<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> استلام بعد تأكيد الدفع</li>' +
           '</ul>' +
           '<a class="btn btn-block" href="order.html?pkg=' + p.slug + '">اطلب الكارت</a>' +
-          '<div class="stock-note ok">متوفر</div>' +
+          '<div class="stock-note ok">تسليم على واتساب</div>' +
         '</div>';
     }).join('');
   }
