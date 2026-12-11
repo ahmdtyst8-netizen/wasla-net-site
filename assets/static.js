@@ -58,7 +58,7 @@
             '<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> كود واحد لمرة واحدة</li>' +
             '<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> استلام بعد تأكيد الدفع</li>' +
           '</ul>' +
-          '<a class="btn btn-block" href="/order.html?pkg=' + p.slug + '">اطلب الكارت</a>' +
+          '<a class="btn btn-block" href="order.html?pkg=' + p.slug + '">اطلب الكارت</a>' +
           '<div class="stock-note ok">متوفر</div>' +
         '</div>';
     }).join('');
