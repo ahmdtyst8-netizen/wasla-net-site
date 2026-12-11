@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>لوحة التحكم | وصلة نت</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/styles.css">
+<style>
+  body { background:#eef4fa; }
+  .adm-head { background:#05152b; color:#c7d9ee; padding:14px 0; }
+  .adm-head .container { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+  .adm-head strong { color:#fff; font-size:1.05rem; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; padding:18px; margin-bottom:16px; box-shadow:var(--shadow-sm); }
+  .card h2 { font-size:1.1rem; margin:0 0 12px; color:var(--navy-900); }
+  .pkg-row { display:grid; grid-template-columns: 1.4fr .8fr .9fr auto; gap:8px; align-items:end; margin-bottom:10px; }
+  .pkg-row label { font-size:.78rem; font-weight:700; color:var(--muted); display:block; margin-bottom:4px; }
+  .pkg-row input { width:100%; padding:10px; border-radius:10px; border:1.5px solid var(--line); font-family:inherit; }
+  .btn-mini { border:1px solid #f3c9c9; background:#fff; color:#b91c1c; border-radius:10px; padding:10px 12px; font-weight:700; cursor:pointer; }
+  .ok-note { background:#ecfdf5; border:1px solid #6ee7b7; color:#065f46; border-radius:12px; padding:12px 14px; font-weight:700; font-size:.9rem; display:none; }
+  .ok-note.show { display:block; }
+  .err-note { background:#fef2f2; border:1px solid #fecaca; color:#b91c1c; border-radius:12px; padding:12px 14px; font-weight:700; font-size:.9rem; display:none; }
+  .err-note.show { display:block; }
+  .hint-box { background:#f0f9ff; border:1px solid #7dd3fc; border-radius:12px; padding:12px 14px; font-size:.85rem; color:#0c4a6e; line-height:1.8; }
+  code, .mono { font-family: ui-monospace, Menlo, monospace; direction:ltr; display:inline-block; background:#f1f5f9; padding:1px 6px; border-radius:6px; font-size:.85rem; }
+  @media (max-width: 560px) { .pkg-row { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+<div class="adm-head"><div class="container">
+  <strong>وصلة نت — لوحة التحكم</strong>
+  <div style="display:flex;gap:8px">
+    <a class="btn btn-sm btn-ghost" href="/" style="color:#c7d9ee;border-color:rgba(255,255,255,.25)">الموقع</a>
+    <button class="btn btn-sm btn-ghost" id="btn-logout" style="color:#c7d9ee;border-color:rgba(255,255,255,.25);display:none">خروج</button>
+  </div>
+</div></div>
+
+<div class="page-wrap"><div class="container" id="app"></div></div>
+<div class="toast" id="toast"></div>
+<script src="/assets/admin-app.js"></script>
+</body>
+</html>
