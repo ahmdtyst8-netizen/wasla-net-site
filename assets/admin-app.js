@@ -13,7 +13,14 @@
   var ESCMAP = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return ESCMAP[c]; }); }
   function toast(m) { var t = document.getElementById('toast'); t.textContent = m; t.classList.add('show'); setTimeout(function () { t.classList.remove('show'); }, 2600); }
-  function ls(k, v) { if (v === undefined) { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } } localStorage.setItem(k, JSON.stringify(v)); }
+  function ls(k, v) {
+    if (v === undefined) {
+      var raw = localStorage.getItem(k);
+      if (raw === null) return null;
+      try { return JSON.parse(raw); } catch (e) { return raw; }
+    }
+    localStorage.setItem(k, JSON.stringify(v));
+  }
   function ss(k, v) { if (v === undefined) { try { return sessionStorage.getItem(k) === '1'; } catch (e) { return false; } } sessionStorage.setItem(k, v ? '1' : '0'); }
 
   async function hashPw(pw, saltB64, iter) {
